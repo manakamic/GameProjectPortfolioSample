@@ -100,5 +100,5 @@ flowchart TD
 
 ## 🔗 メインリポジトリへ
 
-- 📘 [README に戻る](https://github.com/{user}/GameProjectPortfolioSample)
-- 🐛 [Issues](https://github.com/{user}/GameProjectPortfolioSample/issues)
+- 📘 [README に戻る](https://github.com/manakamic/GameProjectPortfolioSample)
+- 🐛 [Issues](https://github.com/manakamic/GameProjectPortfolioSample/issues)

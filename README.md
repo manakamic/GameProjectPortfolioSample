@@ -12,7 +12,7 @@
 
 > 銀河の片隅で、忘れられた古代兵器が目覚める ―― 3D ハイスピードアクション
 
-[![Wiki](https://img.shields.io/badge/詳細-Wiki-blue?logo=github)](https://github.com/{user}/GameProjectPortfolioSample/wiki)
+[![Wiki](https://img.shields.io/badge/詳細-Wiki-blue?logo=github)](https://github.com/manakamic/GameProjectPortfolioSample/wiki)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2011-0078D4?logo=windows)]()
 [![IDE](https://img.shields.io/badge/IDE-VS%202026-5C2D91?logo=visualstudio)]()
 [![Language](https://img.shields.io/badge/Language-C%2FC%2B%2B-00599C?logo=cplusplus)]()
@@ -34,7 +34,7 @@
 | 開発期間 | 6 ヶ月(2025/10 ～ 2026/03) |
 | 開発人数 | 4 名(プログラマー × 2 / プランナー / デザイナー) |
 
-> 🖼 スクリーンショット / プレイ動画は [Wiki: スクリーンショット集](https://github.com/{user}/GameProjectPortfolioSample/wiki/Media-Gallery) を参照
+> 🖼 スクリーンショット / プレイ動画は [Wiki: スクリーンショット集](https://github.com/manakamic/GameProjectPortfolioSample/wiki/Media-Gallery) を参照
 
 ---
 
@@ -64,7 +64,7 @@
 3. ソリューション構成を `Release / x64` に設定
 4. `Phoenix` プロジェクトをスタートアッププロジェクトに設定して F5
 
-> 🔧 詳細手順とトラブルシュート → [Wiki: ビルド方法](https://github.com/{user}/GameProjectPortfolioSample/wiki/Build-And-Run)
+> 🔧 詳細手順とトラブルシュート → [Wiki: ビルド方法](https://github.com/manakamic/GameProjectPortfolioSample/wiki/Build-And-Run)
 
 ---
 
@@ -75,25 +75,25 @@
 ### 🛠 まずは AppFrame から(推奨ルート ★)
 自作 Framework がどう設計され、なぜゲーム量産を可能にしたかを順に解説します。
 
-1. [AppFrame とは](https://github.com/{user}/GameProjectPortfolioSample/wiki/AppFrame-Overview)
-2. [全体アーキテクチャ](https://github.com/{user}/GameProjectPortfolioSample/wiki/AppFrame-Architecture)
-3. [モジュール構成](https://github.com/{user}/GameProjectPortfolioSample/wiki/AppFrame-Modules)
-4. [量産性への工夫](https://github.com/{user}/GameProjectPortfolioSample/wiki/AppFrame-Productivity)
+1. [AppFrame とは](https://github.com/manakamic/GameProjectPortfolioSample/wiki/AppFrame-Overview)
+2. [全体アーキテクチャ](https://github.com/manakamic/GameProjectPortfolioSample/wiki/AppFrame-Architecture)
+3. [モジュール構成](https://github.com/manakamic/GameProjectPortfolioSample/wiki/AppFrame-Modules)
+4. [量産性への工夫](https://github.com/manakamic/GameProjectPortfolioSample/wiki/AppFrame-Productivity)
 
 ### 🎮 ゲーム本体から見る
-1. [ゲーム概要](https://github.com/{user}/GameProjectPortfolioSample/wiki/Game-Overview)
-2. [シーン遷移](https://github.com/{user}/GameProjectPortfolioSample/wiki/Game-Scenes)
-3. [主要システム](https://github.com/{user}/GameProjectPortfolioSample/wiki/Game-Systems)
-4. [データフロー](https://github.com/{user}/GameProjectPortfolioSample/wiki/Game-DataFlow)
-5. [苦労と解決策](https://github.com/{user}/GameProjectPortfolioSample/wiki/Game-Challenges)
+1. [ゲーム概要](https://github.com/manakamic/GameProjectPortfolioSample/wiki/Game-Overview)
+2. [シーン遷移](https://github.com/manakamic/GameProjectPortfolioSample/wiki/Game-Scenes)
+3. [主要システム](https://github.com/manakamic/GameProjectPortfolioSample/wiki/Game-Systems)
+4. [データフロー](https://github.com/manakamic/GameProjectPortfolioSample/wiki/Game-DataFlow)
+5. [苦労と解決策](https://github.com/manakamic/GameProjectPortfolioSample/wiki/Game-Challenges)
 
 ### 📊 採用担当へのアピール
-- 💡 [技術ハイライト](https://github.com/{user}/GameProjectPortfolioSample/wiki/Tech-Highlights)
-- 🤝 [チーム制作の工夫](https://github.com/{user}/GameProjectPortfolioSample/wiki/Team-Collab)
+- 💡 [技術ハイライト](https://github.com/manakamic/GameProjectPortfolioSample/wiki/Tech-Highlights)
+- 🤝 [チーム制作の工夫](https://github.com/manakamic/GameProjectPortfolioSample/wiki/Team-Collab)
 
 ### 🖼 メディア / クレジット
-- 🖼 [スクリーンショット集](https://github.com/{user}/GameProjectPortfolioSample/wiki/Media-Gallery)
-- 👥 [クレジット](https://github.com/{user}/GameProjectPortfolioSample/wiki/Credits)
+- 🖼 [スクリーンショット集](https://github.com/manakamic/GameProjectPortfolioSample/wiki/Media-Gallery)
+- 👥 [クレジット](https://github.com/manakamic/GameProjectPortfolioSample/wiki/Credits)
 
 ---
 
@@ -128,7 +128,7 @@ GameProjectPortfolioSample/
 └─ .gitignore
 ```
 
-> 📐 詳細なディレクトリ / アーキテクチャ図(Mermaid)は [Wiki: アーキテクチャ](https://github.com/{user}/GameProjectPortfolioSample/wiki/AppFrame-Architecture) を参照
+> 📐 詳細なディレクトリ / アーキテクチャ図(Mermaid)は [Wiki: アーキテクチャ](https://github.com/manakamic/GameProjectPortfolioSample/wiki/AppFrame-Architecture) を参照
 
 </details>
 
@@ -140,7 +140,7 @@ GameProjectPortfolioSample/
 - 使用ライブラリ
   - [DXライブラリ](https://dxlib.xsrv.jp/) — 描画 / 入力 / サウンドの基盤
   - [nlohmann/json](https://github.com/nlohmann/json) — JSON データの読み込み(MIT License)
-- そのほか素材については [Wiki: クレジット](https://github.com/{user}/GameProjectPortfolioSample/wiki/Credits) を参照
+- そのほか素材については [Wiki: クレジット](https://github.com/manakamic/GameProjectPortfolioSample/wiki/Credits) を参照
 
 ---
 
@@ -148,7 +148,7 @@ GameProjectPortfolioSample/
 
 | 役割 | メンバー | 主な担当 |
 |---|---|---|
-| 🛠 プログラマー(自身) | [@your-account](https://github.com/{user}) | **AppFrame 設計・実装** / プレイヤー操作 / カメラ |
+| 🛠 プログラマー(自身) | [@your-account](https://github.com/manakamic) | **AppFrame 設計・実装** / プレイヤー操作 / カメラ |
 | 🛠 プログラマー | [@member-b](https://github.com/) | 敵 AI / ステージ進行 / リザルト |
 | 📝 プランナー | [@member-c](https://github.com/) | ゲームデザイン / レベル設計 / バランス調整 |
 | 🎨 デザイナー | [@member-d](https://github.com/) | 3D モデル / UI / エフェクト |

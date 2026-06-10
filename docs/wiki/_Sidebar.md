@@ -26,4 +26,4 @@
 
 ---
 
-🔗 [メインリポへ](https://github.com/{user}/GameProjectPortfolioSample)
+🔗 [メインリポへ](https://github.com/manakamic/GameProjectPortfolioSample)

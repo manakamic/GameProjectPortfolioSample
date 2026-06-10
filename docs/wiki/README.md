@@ -4,6 +4,16 @@
 GitHub Wiki は本体リポジトリとは別の `<repo>.wiki.git` で管理されるため、
 学生のみなさんは以下の手順で自分の作品の Wiki にテンプレを展開してください。
 
+> ⚠ **URL のアカウント名について**
+> README.md / Home.md / _Sidebar.md / _Footer.md 内の URL は、現在サンプルとして
+> アカウント名 `manakamic` で固定値が入っています(`https://github.com/manakamic/...`)。
+> ご自身のリポジトリで使う際は、これら 4 ファイル内の `manakamic` を
+> **自分の GitHub アカウント名に一括置換** してください。
+>
+> ```powershell
+> # 例: VSCode / 任意のエディタで4ファイルの「manakamic」を grep & 置換
+> ```
+
 ---
 
 ## 🚀 セットアップ手順
